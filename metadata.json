@@ -1,0 +1,5 @@
+{
+  "name": "Linzhou - Voice Agent Tutor",
+  "description": "A voice-enabled tutor agent named Linzhou that speaks English and French with an American Chinese accent, powered by Gemini 2.5 Native Audio.",
+  "requestFramePermissions": ["microphone"]
+}
